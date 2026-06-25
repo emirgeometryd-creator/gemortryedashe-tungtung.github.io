@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>geometry dash</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="menu">
+  <h1>GEOMETRY DASH (kind of)</h1>
+
+  <button onclick="startGame('easy')">Easy</button>
+  <button onclick="startGame('medium')">Medium</button>
+  <button onclick="startGame('hard')">Hard</button>
+  <button onclick="startGame('infinite')">Infinite</button>
+
+  <h2>Cube Skin</h2>
+
+  <select id="skinSelect">
+    <option value="cyan">Cyan</option>
+    <option value="red">Red</option>
+    <option value="lime">Lime</option>
+    <option value="gold">Gold</option>
+    <option value="purple">Purple</option>
+  </select>
+</div>
+
+<div id="game">
+
+  <div id="score">0%</div>
+
+  <div id="player"></div>
+
+  <div id="spike"></div>
+
+</div>
+
+<audio id="music" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=arcade-music-loop-110624.mp3">
+</audio>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
